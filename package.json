@@ -1,18 +1,39 @@
 {
-  "name": "my-app",
+  "name": "relay",
   "version": "1.0.0",
   "main": "index.js",
   "dependencies": {
+    "@react-native-async-storage/async-storage": "2.2.0",
     "expo": "~58.1.1",
+    "expo-intent-launcher": "^58.0.3",
+    "expo-notifications": "^58.1.11",
+    "expo-splash-screen": "~58.0.15",
     "expo-status-bar": "~58.0.5",
+    "nativewind": "5.0.0-rc.0",
     "react": "19.3.0",
-    "react-native": "0.88.1"
+    "react-native": "0.88.1",
+    "react-native-css": "3.1.0-rc.0",
+    "react-native-reanimated": "^4.7.1",
+    "react-native-safe-area-context": "^5.11.1",
+    "react-native-worklets": "^0.13.0"
   },
   "scripts": {
     "start": "expo start",
-    "android": "expo start --android",
-    "ios": "expo start --ios",
-    "web": "expo start --web"
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web",
+    "lint": "expo lint"
   },
-  "private": true
+  "overrides": {
+    "lightningcss": "1.30.1"
+  },
+  "private": true,
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.1.12",
+    "eslint": "^9.0.0",
+    "eslint-config-expo": "~58.0.4",
+    "postcss": "8.5.34",
+    "prettier-plugin-tailwindcss": "0.8.1",
+    "tailwindcss": "4.1.12"
+  }
 }

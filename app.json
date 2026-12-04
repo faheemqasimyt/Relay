@@ -1,24 +1,50 @@
 {
   "expo": {
-    "name": "my-app",
-    "slug": "my-app",
+    "name": "Relay",
+    "slug": "relay",
     "version": "1.0.0",
+
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "name": "Relay",
+      "shortName": "Relay",
+      "lang": "en",
+      "description": "Explore Relay, a local-only prototype with a sample 24-hour countdown, fictional chat archive, and original gallery content.",
+      "themeColor": "#100A0C"
+    },
+
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash.png",
+          "backgroundColor": "#100A0C"
+        }
+      ]
+    ],
+
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+
+    "userInterfaceStyle": "dark",
+
+    "assetBundlePatterns": ["**/*"],
     "ios": {
       "supportsTablet": true
     },
     "android": {
+      "package": "com.omar.relay",
+      "versionCode": 1,
+      "blockedPermissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.VIBRATE"
+      ],
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#100A0C"
       }
-    },
-    "web": {
-      "favicon": "./assets/favicon.png"
     }
   }
 }
