@@ -1,10 +1,10 @@
 {
   "expo": {
     "name": "Relay",
-    "slug": "relay",
+    "slug": "Relay",
     "version": "1.0.0",
-
     "web": {
+      "bundler": "metro",
       "favicon": "./assets/favicon.png",
       "name": "Relay",
       "shortName": "Relay",
@@ -12,8 +12,8 @@
       "description": "Explore Relay, a local-only prototype with a sample 24-hour countdown, fictional chat archive, and original gallery content.",
       "themeColor": "#100A0C"
     },
-
     "plugins": [
+      "expo-notifications",
       [
         "expo-splash-screen",
         {
@@ -22,18 +22,17 @@
         }
       ]
     ],
-
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-
     "userInterfaceStyle": "dark",
-
-    "assetBundlePatterns": ["**/*"],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
     "ios": {
       "supportsTablet": true
     },
     "android": {
-      "package": "com.omar.relay",
+      "package": "com.omarFarooq.Relay",
       "versionCode": 1,
       "blockedPermissions": [
         "android.permission.READ_EXTERNAL_STORAGE",
@@ -44,6 +43,11 @@
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#100A0C"
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "d3eea358-ce81-4a78-b1de-bc3cfb865b99"
       }
     }
   }
